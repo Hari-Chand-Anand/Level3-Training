@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Level 3 Expert Telecalling Training Playlist</title>
+  <meta name="description" content="Level 3 expert telecalling training playlist with 5 weeks of daily videos covering negotiation, sales psychology, high-value deals, self-analysis, and coaching.">
+  <style>
+*{box-sizing:border-box;margin:0;padding:0}
+.pl{padding:1.5rem 0;font-family:var(--font-sans)}
+.week-tabs{display:flex;gap:6px;margin-bottom:1.5rem;flex-wrap:wrap}
+.wtab{padding:7px 14px;border-radius:var(--border-radius-md);border:0.5px solid var(--color-border-secondary);font-size:12px;font-weight:500;cursor:pointer;background:transparent;color:var(--color-text-secondary);transition:all .15s}
+.wtab.on{color:var(--color-text-primary);border-color:var(--color-border-primary);background:var(--color-background-secondary)}
+.week-panel{display:none}.week-panel.on{display:block}
+.week-header{display:flex;align-items:center;gap:12px;margin-bottom:1.25rem;padding-bottom:1rem;border-bottom:0.5px solid var(--color-border-tertiary)}
+.wnum{width:40px;height:40px;border-radius:var(--border-radius-md);display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:500;flex-shrink:0}
+.wmeta .wmod{font-size:14px;font-weight:500;color:var(--color-text-primary)}
+.wmeta .wsub{font-size:12px;color:var(--color-text-secondary);margin-top:2px}
+.days{display:flex;flex-direction:column;gap:8px}
+.day-row{display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-md);padding:10px 12px}
+.day-row.assess{background:var(--color-background-secondary);border-style:dashed}
+.dnum{width:32px;height:32px;border-radius:var(--border-radius-md);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:500;flex-shrink:0}
+.dmeta{min-width:0}
+.dtopic{font-size:13px;font-weight:500;color:var(--color-text-primary);margin-bottom:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dvideo{font-size:12px;color:var(--color-text-secondary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dchannel{font-size:11px;color:var(--color-text-tertiary);margin-top:1px}
+.watch-btn{flex-shrink:0;display:inline-flex;align-items:center;gap:5px;font-size:12px;padding:5px 10px;border-radius:var(--border-radius-md);border:0.5px solid var(--color-border-secondary);color:var(--color-text-secondary);text-decoration:none;white-space:nowrap}
+.watch-btn:hover{background:var(--color-background-secondary);color:var(--color-text-primary)}
+.assess-label{font-size:12px;color:var(--color-text-tertiary);font-style:italic}
+
+:root{
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --border-radius-md: 12px;
+  --color-background-primary:#FFFFFF;
+  --color-background-secondary:#F7F7F8;
+  --color-border-primary:#A8A8AD;
+  --color-border-secondary:#D4D4D8;
+  --color-border-tertiary:#E7E7EA;
+  --color-text-primary:#18181B;
+  --color-text-secondary:#52525B;
+  --color-text-tertiary:#7A7A85;
+}
+body{
+  margin:0;
+  background:linear-gradient(180deg,#fafafa 0%,#ffffff 45%);
+  color:var(--color-text-primary);
+  font-family:var(--font-sans);
+}
+.page{
+  width:min(1040px,calc(100% - 32px));
+  margin:0 auto;
+  padding:38px 0 56px;
+}
+.hero{
+  margin-bottom:24px;
+}
+.eyebrow{
+  font-size:12px;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--color-text-tertiary);
+  font-weight:650;
+  margin-bottom:8px;
+}
+h1{
+  font-size:clamp(28px,4vw,44px);
+  line-height:1.05;
+  letter-spacing:-.04em;
+  margin:0 0 10px;
+}
+.hero p{
+  max-width:760px;
+  color:var(--color-text-secondary);
+  font-size:15px;
+  line-height:1.6;
+  margin:0;
+}
+.card{
+  background:rgba(255,255,255,.86);
+  border:1px solid var(--color-border-tertiary);
+  border-radius:22px;
+  box-shadow:0 20px 60px rgba(20,20,30,.06);
+  padding:24px;
+}
+.sr-only{
+  position:absolute;
+  width:1px;
+  height:1px;
+  padding:0;
+  margin:-1px;
+  overflow:hidden;
+  clip:rect(0,0,0,0);
+  white-space:nowrap;
+  border:0;
+}
+.watch-btn span{
+  font-size:10px;
+  transform:translateY(-.5px);
+}
+.watch-btn:focus,
+.wtab:focus{
+  outline:2px solid #4C7DFF;
+  outline-offset:2px;
+}
+.footer-note{
+  margin-top:18px;
+  font-size:12px;
+  color:var(--color-text-tertiary);
+  text-align:center;
+}
+@media (max-width:720px){
+  .page{
+    width:min(100% - 20px,1040px);
+    padding:22px 0 38px;
+  }
+  .card{
+    padding:14px;
+    border-radius:18px;
+  }
+  .week-tabs{
+    display:grid;
+    grid-template-columns:1fr;
+  }
+  .wtab{
+    width:100%;
+    text-align:left;
+  }
+  .week-header{
+    align-items:flex-start;
+  }
+  .day-row{
+    grid-template-columns:40px 1fr;
+    gap:10px;
+  }
+  .watch-btn{
+    grid-column:2;
+    width:max-content;
+    margin-top:2px;
+  }
+  .dtopic,.dvideo{
+    white-space:normal;
+    overflow:visible;
+    text-overflow:clip;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="eyebrow">Telecalling Training · Level 3</div>
+      <h1 id="page-title">Expert Training Playlist</h1>
+      <p>Weeks 11–15 for advanced telecalling skills: negotiation, sales psychology, high-value deal handling, performance review, and coaching leadership.</p>
+    </section>
+
+    <section class="card">
+<h2 class="sr-only">Level 3 expert telecalling training playlist — 5 weeks of daily YouTube videos for negotiation, psychology, high-value deals, performance and coaching</h2>
+
+<div class="pl">
+  <div class="week-tabs">
+    <button class="wtab on" onclick="sw(11)">Week 11 — Negotiation</button>
+    <button class="wtab" onclick="sw(12)">Week 12 — Psychology</button>
+    <button class="wtab" onclick="sw(13)">Week 13 — High-value deals</button>
+    <button class="wtab" onclick="sw(14)">Week 14 — Self-analysis</button>
+    <button class="wtab" onclick="sw(15)">Week 15 — Coaching</button>
+  </div>
+
+  <div id="w11" class="week-panel on">
+    <div class="week-header">
+      <div class="wnum" style="background:#EEEDFE;color:#3C3489">11</div>
+      <div class="wmeta"><div class="wmod">Module 11 — Negotiation fundamentals</div><div class="wsub">Tactical empathy, labelling, anchoring, BATNA, silence as a weapon</div></div>
+    </div>
+    <div class="days">
+      <div class="day-row">
+        <div class="dnum" style="background:#EEEDFE;color:#3C3489">D1</div>
+        <div class="dmeta"><div class="dtopic">What tactical empathy is and why it works</div><div class="dvideo">What is Tactical Empathy? How It Can Help in Negotiations at Work</div><div class="dchannel">Chris Voss · also start Never Split the Difference Introduction & Ch 1</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=yTy6NiJgk_w" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#EEEDFE;color:#3C3489">D2</div>
+        <div class="dmeta"><div class="dtopic">Labelling and mirroring on calls</div><div class="dvideo">Chris Voss — How to Win Negotiations with Tactical Empathy</div><div class="dchannel">Chris Voss · also read Never Split the Difference Ch 2</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=q6lV87bZUfE" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#EEEDFE;color:#3C3489">D3</div>
+        <div class="dmeta"><div class="dtopic">Anchoring and counter-anchoring</div><div class="dvideo">Anchoring | (6) Never Split the Difference — Chris Voss</div><div class="dchannel">Book Summary Channel · also read Never Split the Difference Ch 7</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=OJVs7n_iPzE" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#EEEDFE;color:#3C3489">D4</div>
+        <div class="dmeta"><div class="dtopic">BATNA — your walk-away point</div><div class="dvideo">3 Ways to Improve Your Walk Away Strategy (BATNA)</div><div class="dchannel">Negotiation Experts · also read Never Split the Difference Ch 5</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=LkILoLa5AqM" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#EEEDFE;color:#3C3489">D5</div>
+        <div class="dmeta"><div class="dtopic">Silence as a negotiation weapon</div><div class="dvideo">Why Silence Is Your Most Powerful Negotiation Weapon</div><div class="dchannel">Chris Voss · also read Never Split the Difference Ch 4</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=sgHdFequtLs" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#EEEDFE;color:#3C3489">D6</div>
+        <div class="dmeta"><div class="dtopic">Full negotiation — price pushback sequence</div><div class="dvideo">Never Split the Difference | Negotiation Tactics | Live Chris Voss Interview</div><div class="dchannel">Chris Voss · live interview — study how he applies every tactic in real time</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=Pn4jUD3mc4o" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row assess">
+        <div class="dnum" style="background:#FFF8E6;color:#8A5F00">D7</div>
+        <div class="dmeta"><div class="dtopic">Self-assessment day</div><div class="assess-label">Record a 5-min negotiation roleplay — label at least twice, hold silence after the ask</div></div>
+        <span style="font-size:11px;color:var(--color-text-tertiary);white-space:nowrap">No video</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="w12" class="week-panel">
+    <div class="week-header">
+      <div class="wnum" style="background:#E6F1FB;color:#0C447C">12</div>
+      <div class="wmeta"><div class="wmod">Module 12 — Sales psychology</div><div class="wsub">Cialdini's 6 principles, ethical influence, loss aversion, emotional vs logical buyers</div></div>
+    </div>
+    <div class="days">
+      <div class="day-row">
+        <div class="dnum" style="background:#E6F1FB;color:#0C447C">D1</div>
+        <div class="dmeta"><div class="dtopic">Cialdini's 6 principles of influence</div><div class="dvideo">Robert Cialdini | Six Principles of Influence</div><div class="dchannel">Robert Cialdini · also start Influence Introduction & Ch 1–2</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=eCNeOga965U" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#E6F1FB;color:#0C447C">D2</div>
+        <div class="dmeta"><div class="dtopic">Applying Cialdini's principles ethically on calls</div><div class="dvideo">Influence & Persuasion: 6 Proven Methods to Build Sales Credibility</div><div class="dchannel">Sales training channel · also read Influence Ch 3–4</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=i2IFTALMaGg" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#E6F1FB;color:#0C447C">D3</div>
+        <div class="dmeta"><div class="dtopic">Loss aversion framing</div><div class="dvideo">How to Create Urgency In Sales Using "Loss Aversion"</div><div class="dchannel">Chris Orlob · also read Influence Ch 6</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=4IY3ww3eaTE" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#E6F1FB;color:#0C447C">D4</div>
+        <div class="dmeta"><div class="dtopic">Loss aversion in large deal closings</div><div class="dvideo">Use Loss Aversion to Close Large Deals and Beat the Status Quo</div><div class="dchannel">Corporate Visions · focus on cost of inaction framing in bigger deals</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=SdNsiFbaRuo" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#E6F1FB;color:#0C447C">D5</div>
+        <div class="dmeta"><div class="dtopic">Reading emotional vs logical buyers</div><div class="dvideo">Matt Dixon on all things Challenger Sale — Teach, Tailor, Take Control</div><div class="dchannel">Med Device Unleashed · also read The Challenger Sale Ch 3</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=uxFZC5y_ZtA" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#E6F1FB;color:#0C447C">D6</div>
+        <div class="dmeta"><div class="dtopic">Full psychology integration — all principles in one call</div><div class="dvideo">The CLOSER Framework: Alex Hormozi's High Ticket Sales System</div><div class="dchannel">Study how CLOSER maps to Cialdini — then record your own full psychology call</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=oFGYXILS5Es" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row assess">
+        <div class="dnum" style="background:#FFF8E6;color:#8A5F00">D7</div>
+        <div class="dmeta"><div class="dtopic">Self-assessment day</div><div class="assess-label">Record a 10-min call using at least 3 Cialdini principles + one loss aversion frame</div></div>
+        <span style="font-size:11px;color:var(--color-text-tertiary);white-space:nowrap">No video</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="w13" class="week-panel">
+    <div class="week-header">
+      <div class="wnum" style="background:#E1F5EE;color:#085041">13</div>
+      <div class="wmeta"><div class="wmod">Module 13 — High-value deal handling</div><div class="wsub">Multi-call architecture, decision-maker mapping, champions, cold lead re-engagement, long-cycle urgency</div></div>
+    </div>
+    <div class="days">
+      <div class="day-row">
+        <div class="dnum" style="background:#E1F5EE;color:#085041">D1</div>
+        <div class="dmeta"><div class="dtopic">Multi-call deal architecture</div><div class="dvideo">Alex Hormozi's Advice on High Ticket Sales</div><div class="dchannel">Closer Launchpad · also read The Challenger Sale Ch 4</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=tRUbk2R3CP4" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#E1F5EE;color:#085041">D2</div>
+        <div class="dmeta"><div class="dtopic">Decision-maker mapping</div><div class="dvideo">Teach, Tailor, and Take Control of BIG Deals</div><div class="dchannel">Tom Senatore · also read The Challenger Sale Ch 5</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=wp-5lcu9RSU" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#E1F5EE;color:#085041">D3</div>
+        <div class="dmeta"><div class="dtopic">Building internal champions</div><div class="dvideo">Why Is Teach, Tailor, Take Control Key To Challenger Sale?</div><div class="dchannel">Find Sales Jobs · also read The Challenger Sale Ch 6</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=ecrCqIvByOI" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#E1F5EE;color:#085041">D4</div>
+        <div class="dmeta"><div class="dtopic">Re-engaging cold and ghosted leads</div><div class="dvideo">Ghosting in Sales: How to Follow Up When Prospects Disappear</div><div class="dchannel">Gong · real data on what works when prospects go silent</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=Fl_QTehfSYA" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#E1F5EE;color:#085041">D5</div>
+        <div class="dmeta"><div class="dtopic">Managing urgency across a long sales cycle</div><div class="dvideo">Everything You Probably Don't Know About Negotiation</div><div class="dchannel">Chris Voss · focus on how he maintains momentum across multiple interactions</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=B-VKIn_C41I" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#E1F5EE;color:#085041">D6</div>
+        <div class="dmeta"><div class="dtopic">Full high-value deal simulation — 3-call sequence</div><div class="dvideo">LIVE Sales Training With Jeremy Miner — watch for multi-stage deal handling</div><div class="dchannel">Jeremy Miner · then run your own 3-call simulation with a partner</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=kMexrdOkyOQ" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row assess">
+        <div class="dnum" style="background:#FFF8E6;color:#8A5F00">D7</div>
+        <div class="dmeta"><div class="dtopic">Self-assessment day</div><div class="assess-label">Design a 3-call architecture for your most complex deal type — goal, questions, commitment per call</div></div>
+        <span style="font-size:11px;color:var(--color-text-tertiary);white-space:nowrap">No video</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="w14" class="week-panel">
+    <div class="week-header">
+      <div class="wnum" style="background:#FFF8E6;color:#8A5F00">14</div>
+      <div class="wmeta"><div class="wmod">Module 14 — Performance & self-analysis</div><div class="wsub">KPIs beyond dials, call recording review, diagnosing weak points, personal playbook, benchmarking</div></div>
+    </div>
+    <div class="days">
+      <div class="day-row">
+        <div class="dnum" style="background:#FFF8E6;color:#8A5F00">D1</div>
+        <div class="dmeta"><div class="dtopic">KPIs that actually predict performance</div><div class="dvideo">Why Talk Time is the Worst KPI for Measuring Sales Performance</div><div class="dchannel">Jeb Blount · also read Fanatical Prospecting Ch 9</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=UW2mcyoJNfk" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#FFF8E6;color:#8A5F00">D2</div>
+        <div class="dmeta"><div class="dtopic">Call recording review framework</div><div class="dvideo">Sales Coaching 101: Strategies for Highly Effective Conversations</div><div class="dchannel">Salesloft · 4-inflection-point framework for reviewing your own recordings</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=5WOGzNIfvMo" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#FFF8E6;color:#8A5F00">D3</div>
+        <div class="dmeta"><div class="dtopic">Diagnosing your own weak points</div><div class="dvideo">How to Be a Great Sales Coach: Master the Art of Active Listening</div><div class="dchannel">Marc Wayshak · apply the self-coaching lens to your own calls</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=Zt7qrAlihAM" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#FFF8E6;color:#8A5F00">D4</div>
+        <div class="dmeta"><div class="dtopic">Building your personal playbook</div><div class="dvideo">Key Sales Metrics You Should Track</div><div class="dchannel">Sales tips channel · use this as the frame for what goes in your playbook</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=NyEefAzdJyw" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#FFF8E6;color:#8A5F00">D5</div>
+        <div class="dmeta"><div class="dtopic">Benchmarking against team data</div><div class="dvideo">Sales Coaching and Development: Build High Performing Teams</div><div class="dchannel">Coaching channel · how to read team data without comparing identity</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=tcJedmquscY" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#FFF8E6;color:#8A5F00">D6</div>
+        <div class="dmeta"><div class="dtopic">Full performance review session</div><div class="dvideo">Sales Skills Coaching: How Great Sales Leaders Develop Their People</div><div class="dchannel">Pivotal Advisors · then run your own 30-min self-review and produce a 1-pager</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=RrSO7cQ9vr4" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row assess">
+        <div class="dnum" style="background:#FFF8E6;color:#8A5F00">D7</div>
+        <div class="dmeta"><div class="dtopic">Self-assessment day</div><div class="assess-label">Run a 30-min self-review: KPIs + recording analysis + 30-day target. Present 1-pager to manager.</div></div>
+        <span style="font-size:11px;color:var(--color-text-tertiary);white-space:nowrap">No video</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="w15" class="week-panel">
+    <div class="week-header">
+      <div class="wnum" style="background:#FAECE7;color:#712B13">15</div>
+      <div class="wmeta"><div class="wmod">Module 15 — Coaching & floor leadership</div><div class="wsub">Shadowing, debriefing bad calls, running roleplay sessions, objection banks, skill vs mindset gap</div></div>
+    </div>
+    <div class="days">
+      <div class="day-row">
+        <div class="dnum" style="background:#FAECE7;color:#712B13">D1</div>
+        <div class="dmeta"><div class="dtopic">How to shadow and give live feedback</div><div class="dvideo">15 Coaching Strategies to Boost Sales Performance</div><div class="dchannel">Sales coaching channel · also read The Challenger Sale Ch 9</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=_GUg1j-vQng" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#FAECE7;color:#712B13">D2</div>
+        <div class="dmeta"><div class="dtopic">Debriefing a bad call with a junior</div><div class="dvideo">How to Be a Great Sales Coach: Master the Art of Active Listening</div><div class="dchannel">Marc Wayshak · ask-first structure for post-call debriefs</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=Zt7qrAlihAM" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#FAECE7;color:#712B13">D3</div>
+        <div class="dmeta"><div class="dtopic">Running effective team roleplay sessions</div><div class="dvideo">7 KEY STEPS OF SALES ROLE PLAYING</div><div class="dchannel">Sales training · 7-step structure — then facilitate your own 30-min session</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=qp6_MnOvKpI" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#FAECE7;color:#712B13">D4</div>
+        <div class="dmeta"><div class="dtopic">Building team scripts and objection banks</div><div class="dvideo">The Simple Cold Call Framework No One Talks About (Ft. Josh Braun)</div><div class="dchannel">Josh Braun & Sell Better · study how he systematises his best approaches</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=d9tgc7o3-qQ" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#FAECE7;color:#712B13">D5</div>
+        <div class="dmeta"><div class="dtopic">Skill gap vs mindset gap in junior callers</div><div class="dvideo">Sales Skills Coaching: How Great Sales Leaders Develop Their People</div><div class="dchannel">Pivotal Advisors · the can't/won't/doesn't know diagnostic framework</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=RrSO7cQ9vr4" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row">
+        <div class="dnum" style="background:#FAECE7;color:#712B13">D6</div>
+        <div class="dmeta"><div class="dtopic">Full coaching simulation — shadow, debrief, roleplay</div><div class="dvideo">Alex Hormozi's #1 Closer Was SHOCKED After This Role Play</div><div class="dchannel">Study the coaching debrief style — then run your own full coaching day</div></div>
+        <a class="watch-btn" href="https://www.youtube.com/watch?v=JlRqxVuCeR0" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch</a>
+      </div>
+      <div class="day-row assess">
+        <div class="dnum" style="background:#FFF8E6;color:#8A5F00">D7</div>
+        <div class="dmeta"><div class="dtopic">Final self-assessment — all 5 modules</div><div class="assess-label">Run a full coaching day: shadow + debrief + roleplay. You are now Level 3 exam-ready.</div></div>
+        <span style="font-size:11px;color:var(--color-text-tertiary);white-space:nowrap">No video</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function sw(n){
+  document.querySelectorAll('.week-panel').forEach(p=>p.classList.remove('on'));
+  document.querySelectorAll('.wtab').forEach(t=>t.classList.remove('on'));
+  document.getElementById('w'+n).classList.add('on');
+  document.querySelectorAll('.wtab')[n-11].classList.add('on');
+}
+</script>
+    </section>
+
+    <div class="footer-note">Designed as a static Vercel-ready training page.</div>
+  </main>
+</body>
+</html>
